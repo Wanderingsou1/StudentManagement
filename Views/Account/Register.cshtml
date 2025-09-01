@@ -1,0 +1,29 @@
+@model StudentPortal.Models.Student
+<h2>Register</h2>
+<form asp-action="Register" method="post">
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control"/>
+    </div>
+    <div class="form-group">
+        <label asp-for="Username"></label>
+        <input asp-for="Username" class="form-control"/>
+    </div>
+    <div class="form-group">
+        <label asp-for="Password"></label>
+        <input asp-for="Password" type="password" class="form-control"/>
+    </div>
+    <div class="form-group">
+        <label asp-for="DOB"></label>
+        <input asp-for="DOB" type="date" class="form-control"/>
+    </div>
+    <div class="form-group">
+        <label asp-for="CGPA"></label>
+        <input asp-for="CGPA" class="form-control"/>
+    </div>
+    <div class="form-group">
+        <label asp-for="DepartmentId">Department</label>
+        <select asp-for="DepartmentId" asp-items="ViewBag.Departments" class="form-control"></select>
+    </div>
+    <button type="submit" class="btn btn-primary mt-3">Register</button>
+</form>

@@ -1,0 +1,9 @@
+@model StudentPortal.Models.Student
+<h2>Student Details</h2>
+<ul class="list-group">
+    <li class="list-group-item"><strong>Name:</strong> @Model.Name</li>
+    <li class="list-group-item"><strong>Username:</strong> @Model.Username</li>
+    <li class="list-group-item"><strong>DOB:</strong> @Model.DOB.ToShortDateString()</li>
+    <li class="list-group-item"><strong>CGPA:</strong> @Model.CGPA</li>
+    <li class="list-group-item"><strong>Department:</strong> @Model.Department?.DepartmentName</li>
+</ul>
